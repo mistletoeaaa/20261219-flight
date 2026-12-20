@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>Icewing — North Pass Rescue</title>
+<style>
+body{margin:0;background:#102842;overflow:hidden;color:#fff;font:600 14px Arial;user-select:none}
+*{touch-action:none;box-sizing:border-box}
+canvas{display:block;width:100vw;height:100dvh}
+nav{position:fixed;right:3vw;top:4vh;display:flex;gap:7px}
+button{font:700 12px Arial;letter-spacing:.5px;border:1px solid #ffffff66;background:#102b42b0;color:white;padding:11px 15px;border-radius:22px;cursor:pointer}
+button:active{background:#eb492a}
+#thrust{position:fixed;right:3vw;bottom:4vh;display:flex;gap:12px}
+#thrust button{border-radius:50%;font-size:23px;width:54px;height:54px}
+@media(max-width:650px){nav{top:15px}nav button{font-size:11px;padding:9px}}
+</style>
+</head>
+<body>
+<canvas aria-label="Icewing rescue flight"></canvas>
+<nav><button id="aid">ASSIST · M</button><button id="hold">▶</button><button id="retry">↻ R</button></nav>
+<div id="thrust"><button id="brake">−</button><button id="power">+</button></div>
+<script src="pilot.js"></script>
+<script src="glacier.js"></script>
+<script src="contact.js"></script>
+<script src="rescue.js"></script>
+</body>
+</html>
+
