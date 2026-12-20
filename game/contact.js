@@ -85,7 +85,7 @@ function drawDebris(){
     pen.fillStyle="#ff6625"
     pen.fillRect(0,0,width,height)
   }
-  pen.translate(width/2,skyline+19*focus/51)
+  pen.translate(width/2,height*.716)
   for(const p of s.debris){
     pen.save()
     pen.globalAlpha=Math.max(0,1-p.age/p.life)
